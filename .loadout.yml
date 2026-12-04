@@ -1,5 +1,6 @@
 targets: [claude, cursor]
 skills:
+  - github-projects
   - loadout-discovery
   # Telemetry — the FOUNDRY surface split, the ftue_completed activation event,
   # and the built-bundle check that catches a game shipping unmeasured.
@@ -11,3 +12,4 @@ skills:
   - deploy-to-vercel
   # This game ships a playable ad build alongside the app.
   - playable-kit
+  - game-audio
